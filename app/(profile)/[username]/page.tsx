@@ -18,7 +18,7 @@ const Page = async ({ params }: { params: Promise<{ username: string }> }) => {
   });
 
   return (
-    // @ts-ignore
+    // @ts-expect-error Async Server Component
     <TreeBioProfile profileData={profileData} />
   )
 }

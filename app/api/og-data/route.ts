@@ -23,6 +23,7 @@ export async function GET(request: NextRequest) {
   try {
     // Validate URL
     new URL(url);
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   } catch (error) {
     return NextResponse.json({ error: 'Invalid URL' }, { status: 400 });
   }
